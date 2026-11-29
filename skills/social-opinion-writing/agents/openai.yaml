@@ -1,4 +1,4 @@
 interface:
   display_name: "社情民意信息写作与去AI味"
-  short_description: "支持全国与地方口径，约2500字讲清病症、病因和办法，语言精炼直白"
-  default_prompt: "使用 $social-opinion-writing，按已确认层级和材料成稿；未另定时正文约2500字、整篇不超过3000字、建议原则上不超过3项，以精炼冒段点题，用数据案例写病症、制度机制查病因。"
+  short_description: "支持全国与地方口径，整篇2500至3000字讲清病症、病因和办法，语言精炼直白"
+  default_prompt: "使用 $social-opinion-writing，按已确认层级和材料成稿；完整稿整篇2500至3000字、建议原则上不超过3项，以精炼冒段点题，用数据案例写病症、制度机制查病因。"
