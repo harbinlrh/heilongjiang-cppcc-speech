@@ -1,0 +1,4 @@
+interface:
+  display_name: "哈尔滨提案与社情民意研究稿"
+  short_description: "撰写哈尔滨市级提案及社情民意，以本地证据分析问题成因，形成可报送的正式文稿"
+  default_prompt: "请用 $harbin-policy-proposal-report 根据所给线索撰写哈尔滨市级提案或社情民意，生成可报送的 Word。"
